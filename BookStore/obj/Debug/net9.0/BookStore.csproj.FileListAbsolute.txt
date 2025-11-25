@@ -1,0 +1,870 @@
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\appsettings.json
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\BookStore.staticwebassets.runtime.json
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\BookStore.staticwebassets.endpoints.json
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\BookStore.exe
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\BookStore.deps.json
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\BookStore.runtimeconfig.json
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\BookStore.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\BookStore.pdb
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.csproj.AssemblyReference.cache
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.AssemblyInfoInputs.cache
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.AssemblyInfo.cs
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.RazorAssemblyInfo.cache
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.RazorAssemblyInfo.cs
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\scopedcss\bundle\BookStore.styles.css
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\scopedcss\projectbundle\BookStore.bundle.scp.css
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ofa40bqe71-b9sayid5wm.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\14ipv7q33s-bqjiyaj88i.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\rh65p086id-c2jlpeoesf.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\eb27mqwgz2-erw9l3u2r3.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\9glsckmvxo-aexeepp0ev.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\hh8ihyobdx-d7shbmvgxk.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\bww8ud00yd-ausgxo2sd3.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\edcrak57d7-k8d9w2qqmf.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\sf8kf2lula-cosvhxvwiu.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\3tzsqhslk9-ub07r2b239.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\oxk5o6czdw-fvhpjtyr6v.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\k8b25g0zwc-b7pk76d08c.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\8axix7wldr-fsbi9cje9m.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\d5z9sfpxbi-rzd6atqjts.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\u8428c4e9i-ee0r1s7dh0.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\tg53r17ghy-dxx9fxp4il.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\nlrl0f3xs3-jd9uben2k1.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\1fc4q00scq-khv3u5hwcm.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\8xykfy6qmd-r4e9w2rdcm.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\vsrbd71spn-lcd1t2u6c8.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\cynp17w084-c2oey78nd0.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\7o8oyvng68-tdbxkamptv.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\h9vwtoirpy-j5mq2jizvt.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\o5k23vqhrk-06098lyss8.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\iznc766avz-nvvlpmu67g.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ns4583i71s-s35ty4nyc5.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\47012z8l2l-pj5nd1wqec.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\4vzefxwp2m-46ein0sx1k.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\bh4v3mdph9-v0zj4ognzu.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\l186vlgaag-37tfw0ft22.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\rsc7qacj1u-hrwsygsryq.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\z408qb6q7a-pk9g2wxc8p.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\qfr28sqcy1-ft3s53vfgj.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\0k1i85ntyh-6cfz1n2cew.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\xa379ftczi-6pdc2jztkx.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\lr5hmrr0j7-493y06b0oq.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ivy2s9gwh5-iovd86k7lj.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\higufxz8op-vr1egmr9el.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\s3tglgz8hr-kbrnm935zg.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\vw9sls9bhj-jj8uyg4cgr.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ym8tkpcl2i-y7v9cxd14o.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\zzna4nrm5w-notf2xhcfb.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\igscs4x0yk-h1s4sie4z3.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\zap00c0tb5-63fj8s7r0e.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\pogzkicjpz-0j3bgjxly4.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\j3hwsq15kh-47otxtyo56.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\q3naettu8c-4v8eqarkd7.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ypthv7q62w-83jwlth58m.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\t6e3b82hrf-mrlpezrjn3.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\uocis9wxbx-lzl9nlhx6b.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\2tikzqlmtu-ag7o75518u.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\tpsq5dibur-0i3buxo5is.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\t0qo7o574p-o1o13a6vjx.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\b9lhb08218-ttgo8qnofa.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ay87r24q7h-61n19gt1b8.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\dgth7og3l4-bqjiyaj88i.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\y1lbe4pzpg-c2jlpeoesf.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\a4zten6pm9-erw9l3u2r3.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ojd9ietgtg-aexeepp0ev.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\2i1xel09ye-d7shbmvgxk.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\xulhpjnc9k-ausgxo2sd3.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\31hro1tifi-k8d9w2qqmf.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\4t4imivor6-cosvhxvwiu.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\n3hs85yam0-ub07r2b239.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\hixot0yhgy-fvhpjtyr6v.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\lk5szq379t-b7pk76d08c.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ipbdaa0hh1-fsbi9cje9m.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\gjvfvyn7vc-rzd6atqjts.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\1oeamt8uwq-ee0r1s7dh0.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\xi7rc134kc-dxx9fxp4il.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\klmo6nhhh3-jd9uben2k1.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\gys63fppnz-khv3u5hwcm.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\op6qi4x1rx-r4e9w2rdcm.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\wwnnttp4co-lcd1t2u6c8.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\r35camctly-c2oey78nd0.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\7srlrm7kti-tdbxkamptv.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\fgnexzpehu-j5mq2jizvt.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\exq1i1typw-06098lyss8.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\kafgsgbhv1-nvvlpmu67g.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\f8mpxl2kqe-s35ty4nyc5.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\l9b3rxualj-pj5nd1wqec.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\dix6ijodyw-46ein0sx1k.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\pwkc2g1q22-v0zj4ognzu.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\uzu4uaho6g-37tfw0ft22.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\c2srffku0v-hrwsygsryq.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\s70vaoxz7j-pk9g2wxc8p.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\sshgfvnel6-ft3s53vfgj.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ic5mbpnnxc-6cfz1n2cew.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\icg69dr8o0-6pdc2jztkx.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\2fll41v155-493y06b0oq.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\q2ozv1wu6s-iovd86k7lj.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\i43t1fsiih-vr1egmr9el.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\w28qfjwoyf-kbrnm935zg.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\xx9s970rkf-jj8uyg4cgr.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\qkcow9l0h0-y7v9cxd14o.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\fkfvhiy9ib-notf2xhcfb.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\sijqchba4v-h1s4sie4z3.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\r1j6zaonyq-63fj8s7r0e.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\xtdkj7tdb2-0j3bgjxly4.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\hfe6azs6j2-47otxtyo56.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\wi19jp4k44-4v8eqarkd7.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\2k96zuulfc-356vix0kms.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\dv6765bboz-83jwlth58m.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\1ipsfngf6s-mrlpezrjn3.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\1nr0l4ua67-lzl9nlhx6b.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\car85mdkbi-ag7o75518u.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\684acnn6ti-x0q3zqp4vz.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ayak1mbie5-0i3buxo5is.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\99732i25d6-o1o13a6vjx.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\oj541bktdx-ttgo8qnofa.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\q0ekrtw9uv-2z0ns9nrw6.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\5z66pvh908-muycvpuwrr.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ljkk4qz21w-87fc7y1x7t.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\ldzbwm9g07-mlv21k5csn.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\en78etzcrp-zk7abynole.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\lhli7oxrc8-zk7abynole.gz
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\staticwebassets\msbuild.BookStore.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\staticwebassets\msbuild.BookStore.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\staticwebassets\msbuild.build.BookStore.props
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.BookStore.props
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.BookStore.props
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.csproj.Up2Date
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\refint\BookStore.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.pdb
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\BookStore.genruntimeconfig.cache
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\ref\BookStore.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Asus\source\repos\BookStore\BookStore\obj\Debug\net9.0\compressed\3h1t6up3z5-yez77zr8ir.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\appsettings.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\BookStore.staticwebassets.runtime.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\BookStore.staticwebassets.endpoints.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\BookStore.exe
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\BookStore.deps.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\BookStore.runtimeconfig.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\BookStore.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\BookStore.pdb
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.csproj.AssemblyReference.cache
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.AssemblyInfoInputs.cache
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.AssemblyInfo.cs
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.csproj.CoreCompileInputs.cache
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.RazorAssemblyInfo.cache
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.RazorAssemblyInfo.cs
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\scopedcss\bundle\BookStore.styles.css
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\scopedcss\projectbundle\BookStore.bundle.scp.css
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.csproj.Up2Date
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\refint\BookStore.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.pdb
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\BookStore.genruntimeconfig.cache
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\ref\BookStore.dll
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\ofa40bqe71-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\j9swiz3yzq-{0}-90yqlj465b-90yqlj465b.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\vltxs1u3vm-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\14ipv7q33s-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\rh65p086id-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\eb27mqwgz2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\9glsckmvxo-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\hh8ihyobdx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\bww8ud00yd-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\edcrak57d7-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\sf8kf2lula-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\3tzsqhslk9-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\oxk5o6czdw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\k8b25g0zwc-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\8axix7wldr-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\d5z9sfpxbi-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\u8428c4e9i-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\tg53r17ghy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\nlrl0f3xs3-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\1fc4q00scq-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\8xykfy6qmd-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\vsrbd71spn-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\cynp17w084-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\7o8oyvng68-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\h9vwtoirpy-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\o5k23vqhrk-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\iznc766avz-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\ns4583i71s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\47012z8l2l-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\4vzefxwp2m-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\bh4v3mdph9-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\l186vlgaag-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\rsc7qacj1u-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\z408qb6q7a-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\qfr28sqcy1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\0k1i85ntyh-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\xa379ftczi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\lr5hmrr0j7-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\ivy2s9gwh5-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\higufxz8op-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\s3tglgz8hr-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\vw9sls9bhj-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\ym8tkpcl2i-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\zzna4nrm5w-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\igscs4x0yk-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\zap00c0tb5-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\pogzkicjpz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\j3hwsq15kh-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\q3naettu8c-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\ldxy2n3w6q-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\ypthv7q62w-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\t6e3b82hrf-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\uocis9wxbx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\2tikzqlmtu-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\9muusbdg0a-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\tpsq5dibur-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\t0qo7o574p-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\b9lhb08218-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\a3ygkwa5zy-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\nezrqnk58p-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\v0zgfp0y55-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\nw0xaq4w3z-{0}-yez77zr8ir-yez77zr8ir.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\5goexuogjg-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\vpve6hr6ry-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\w29e4r2jij-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\rv9ibtch47-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\zwuduxp2gu-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\2fps0yzml7-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\nmnrqlz193-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\iwrm3dd1lm-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\vn4ixu52pf-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\7yfogiz5x5-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\xtb43q6vhp-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\mumtbgwdnz-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\zse7tgznw4-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\1cksfc26yv-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\benjgfb67t-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\a2ho51y0jh-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\y2jri6tk11-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\y76obtl9g6-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\kfu71s2imk-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\5jn6ck6n2p-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\o4avoq7270-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\cto89imk3p-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\66ki5eq5qt-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\azerwv72kg-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\72zs4auhkh-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\aubw8sicb7-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\91qbvji6bb-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\h4u68ooij9-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\ryckwnu0ex-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\s6wbc4amch-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\q6lz5ihd5x-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\hosikxi4px-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\koamh47xpw-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\ujv61rg68r-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\lypavfd4bs-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\xceixyerk8-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\bs2jd5dtbb-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\4nrffzdxd5-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\jzqec8ls1b-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\hecrtrjxws-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\vjtl0nj2po-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\5u5w3ulggq-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\hbp5q175l5-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\cwq4858ypv-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\cld3rreagh-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\qorcelxxn6-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\pubtc1fjxj-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\3xulamewt4-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\9z4d42nqys-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\8lhm71uk0v-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\xjv2b0mhm5-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\webuq97ueb-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\zurdehxkek-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\up5lrtlq7w-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\qifzgu69tr-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\rvz9k4xbgx-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\awys7pnrwf-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\bzeof3qwau-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\vcqcbe9vnf-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\ug0d24xyuk-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\b18qs7trft-{0}-jkunw2oive-jkunw2oive.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\compressed\4avc2qbxsz-{0}-jkunw2oive-jkunw2oive.gz
+C:\Users\Suchit Amatya\Downloads\Lab8thSem\Project\BookStore\BookStore\BookStore\obj\Debug\net9.0\swae.build.ex.cache
